@@ -11,7 +11,13 @@ Strings with more than two resolutions are supported, see [More than two resolut
 
 ## Installation
 
-From GitHub:
+From [PyPI](https://pypi.org/project/beadview/):
+
+```bash
+pip install "beadview[all]"   # or just "beadview" for the core package
+```
+
+The latest development version from GitHub:
 
 ```bash
 pip install "beadview[all] @ git+https://github.com/ThallmairLab/beadview.git"
