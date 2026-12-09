@@ -70,13 +70,13 @@ mapping.get_smiles()                              # 'CCCCCO'
 
 Mappings of a few simple molecules, drawn with `show_bead_labels=True, remove_background=False`. The bead types illustrate the syntax;
 check them against the Martini 3 parameters before using them. The images are made by
-[docs/make_examples.py](docs/make_examples.py).
+[docs/make_examples.py](https://github.com/ThallmairLab/beadview/blob/main/docs/make_examples.py).
 
 | molecule | CGSmiles | drawing |
 |----------|----------|---------|
-| octane | `{[#C1A][#C1B]}.{#C1A=CCCC[$],#C1B=[$]CCCC}` | <img src="docs/images/octane.svg" height="70"> |
-| benzene | `{[#TC5]1[#TC5][#TC5]1}.{#TC5=[$]cc[$]}` | <img src="docs/images/benzene.svg" height="110"> |
-| phenol | `{[#TC5]1[#TC5][#TN6]1}.{#TC5=[$]cc[$],#TN6=[$]c(O)c[$]}` | <img src="docs/images/phenol.svg" height="110"> |
+| octane | `{[#C1A][#C1B]}.{#C1A=CCCC[$],#C1B=[$]CCCC}` | <img src="https://raw.githubusercontent.com/ThallmairLab/beadview/main/docs/images/octane.svg" height="70"> |
+| benzene | `{[#TC5]1[#TC5][#TC5]1}.{#TC5=[$]cc[$]}` | <img src="https://raw.githubusercontent.com/ThallmairLab/beadview/main/docs/images/benzene.svg" height="110"> |
+| phenol | `{[#TC5]1[#TC5][#TN6]1}.{#TC5=[$]cc[$],#TN6=[$]c(O)c[$]}` | <img src="https://raw.githubusercontent.com/ThallmairLab/beadview/main/docs/images/phenol.svg" height="110"> |
 
 - **octane**: two 4:1 beads. Both fragments are the same bead type, so they are told apart by a trailing uppercase
   letter (`C1A`, `C1B`), which is stripped from the bead type.
@@ -97,7 +97,7 @@ azobenzene.save("azobenzene.svg", show_bead_labels=True, show_bonds=True, show_v
                 remove_background=False)
 ```
 
-<img src="docs/images/azobenzene.svg" height="220">
+<img src="https://raw.githubusercontent.com/ThallmairLab/beadview/main/docs/images/azobenzene.svg" height="220">
 
 ## CGSmiles annotations used
 
